@@ -19,8 +19,8 @@ Attach screenshots in a `/proof` folder to prove your usage of intelligent logic
 ## Screenshots 
 Add project screenshots to the `./assets` directory showing the camera view and the red/orange/green warning screens:
 
-![Scanner](https://drive.google.com/file/d/1uepZ6-LxXPIcCCij25NZWxxjT2DJKqSS/view?usp=drive_link)  
-![Alert Modal](https://drive.google.com/file/d/1uICpXreWYY-OpB0ovps16r9gQXEbEO5f/view?usp=drive_link)
+![Scanner](#)(https://drive.google.com/file/d/1uepZ6-LxXPIcCCij25NZWxxjT2DJKqSS/view?usp=drive_link)  
+![Alert Modal](#)(https://drive.google.com/file/d/1uICpXreWYY-OpB0ovps16r9gQXEbEO5f/view?usp=drive_link)
 
 ---
 ## Demo Video
